@@ -8,3 +8,5 @@
 준비물 : 개인별 개발도구, 신분증(주민등록증, 운전면허증 / 고교생의 경우 학생증)
            - 신분증 미지참시 참석이 제한될 수 있으니 유의바랍니다.
 
+## windowform에서 MVP 패턴 예제
+https://github.com/mrts/winforms-mvp
