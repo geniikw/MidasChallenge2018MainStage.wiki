@@ -9,4 +9,12 @@
            - 신분증 미지참시 참석이 제한될 수 있으니 유의바랍니다.
 
 ## windowform에서 MVP 패턴 예제
+```
 https://github.com/mrts/winforms-mvp
+```
+
+## coroutine을 구현하기 위한 참고 예제 
+UniRx에 포함 되어 있는 microCoroutine 
+```
+https://github.com/neuecc/UniRx/blob/master/Assets/Plugins/UniRx/Scripts/InternalUtil/MicroCoroutine.cs
+```
