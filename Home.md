@@ -1,5 +1,9 @@
 대회준비에 관한 걸 작성함
 
+## 구글 프레젠테이션 
+https://docs.google.com/presentation/d/1bNyGObj4yhe0ChOfVHQXn7FBsYH-5_vc_LI8ltcexUk/edit#slide=id.p
+
+
 ## email 안내문
 시작시간 : 5.26(토) 10:00 / 여유로운 도착 부탁드립니다.
 
