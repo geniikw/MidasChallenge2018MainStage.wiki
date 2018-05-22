@@ -15,7 +15,7 @@ https://docs.google.com/presentation/d/1bNyGObj4yhe0ChOfVHQXn7FBsYH-5_vc_LI8ltce
 - 유니티3D : https://unity3d.com/kr/get-unity/download/archive?_ga=2.101618753.157401167.1526970294-1174041746.1522034756
 에서 2018.1.1(혹시 다른걸 원하시면 바꿔도 무관) 
 
-VisualStudio : 2017 현재 저장소 클론.
+- VisualStudio : 2017 현재 저장소 클론.
 
 ## windowform에서 MVP 패턴 예제
 ```
