@@ -12,6 +12,8 @@ https://docs.google.com/presentation/d/1bNyGObj4yhe0ChOfVHQXn7FBsYH-5_vc_LI8ltce
 준비물 : 개인별 개발도구, 신분증(주민등록증, 운전면허증 / 고교생의 경우 학생증)
            - 신분증 미지참시 참석이 제한될 수 있으니 유의바랍니다.
 
+
+## 프로그램준비
 - 유니티3D : https://unity3d.com/kr/get-unity/download/archive?_ga=2.101618753.157401167.1526970294-1174041746.1522034756
 에서 2018.1.1(혹시 다른걸 원하시면 바꿔도 무관) 
 
