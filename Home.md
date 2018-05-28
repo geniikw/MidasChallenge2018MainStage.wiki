@@ -1,9 +1,5 @@
 대회준비에 관한 걸 작성함
 
-## 구글 프레젠테이션 
-https://docs.google.com/presentation/d/1bNyGObj4yhe0ChOfVHQXn7FBsYH-5_vc_LI8ltcexUk/edit#slide=id.p
-
-
 ## email 안내문
 시작시간 : 5.26(토) 10:00 / 여유로운 도착 부탁드립니다.
 
@@ -14,9 +10,6 @@ https://docs.google.com/presentation/d/1bNyGObj4yhe0ChOfVHQXn7FBsYH-5_vc_LI8ltce
 
 
 ## 프로그램준비
-- 유니티3D : https://unity3d.com/kr/get-unity/download/archive?_ga=2.101618753.157401167.1526970294-1174041746.1522034756
-에서 2018.1.1(혹시 다른걸 원하시면 바꿔도 무관) 
-
 - VisualStudio : 2017 현재 저장소 클론.
 
 ## windowform에서 MVP 패턴 예제
